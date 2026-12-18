@@ -1,0 +1,22 @@
+# <img src="icon.svg" width="36" alt=""> Singularity_RSI
+
+Singularity_RSI tests recursive self-improvement, AI training, inference, and machine learning research capabilities across 40 individual test environments.
+
+## Results
+
+[Download CSV](https://raw.githubusercontent.com/kodasdream/Singularity_RSI/main/results.csv) · [Singularity Index](https://singularityindex.xyz/#in-house)
+
+| Model | Score |
+|:---|---:|
+| GPT-6.3 Astra | 23.3% |
+| Gemini 4 Neon | 18.4% |
+| Opus-Next | 12.3% |
+| Gemini 4 Carbon | 9.2% |
+| Fable 5.2 | 8.8% |
+| Opus 5.5 | 8.1% |
+| DeepSeek V4.1 Flash 1214 | 7.6% |
+| Sonnet-Next | 7.4% |
+| DeepSeek V4.1 Flash 1017 | 5.9% |
+| DeepSeek V4.1 Flash (original) | 1.3% |
+| Mistral 5 Flash Preview | 0.7% |
+| Mistral 5 Nano Preview | 0.0% |
