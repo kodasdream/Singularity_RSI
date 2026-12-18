@@ -10,6 +10,8 @@ Singularity_RSI tests recursive self-improvement, AI training, inference, and ma
 |:---|---:|
 | GPT-6.3 Astra | 23.3% |
 | Gemini 4 Neon | 18.4% |
+| Gemini 4 Helium | 17.5% |
+| GPT-6.2 Astra | 16.3% |
 | Opus-Next | 12.3% |
 | Gemini 4 Carbon | 9.2% |
 | Fable 5.2 | 8.8% |
