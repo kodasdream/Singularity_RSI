@@ -20,9 +20,9 @@ Singularity_RSI tests recursive self-improvement, AI training, inference, and ma
 | DeepSeek V4.1 Flash 1017 | 5.9% |
 | Kimi K3.1-Pro | 3.6% |
 | GPT-6.1 Terra | 2.8% |
+| Mistral 5 Flash Preview | 1.7% |
 | DeepSeek V4.1 Flash (original) | 1.3% |
 | GPT-6 Sol | 1.3% |
-| Mistral 5 Flash Preview | 0.7% |
 | Qwen 4 35B-A3B | 0.3% |
-| Mistral 5 Nano Preview | 0.0% |
+| Mistral 5 Nano Preview | 0.1% |
 | GPT-6 Luna | 0.0% |
